@@ -46,3 +46,10 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+# HW4: local databases and reports
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+data/hw4/
